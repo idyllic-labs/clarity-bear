@@ -178,6 +178,6 @@ bun assets/draw.ts
 
 The last command draws the diagrams and the terminal picture again from the library.
 
-## Licence
+## License
 
 [MIT](LICENSE). Made by William Chen at [Idyllic Labs](https://idylliclabs.com). The first version was designed with Julius Lattke, around his instruction to an AI to ask one question at a time. The café, the goldfish and the bug are invented.
