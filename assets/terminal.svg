@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 452" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" role="img"><title>Clarity Bear in a terminal</title><desc>The brief so far, with one clear line, one partly frosted and five covered, and the next question with two answers to choose from.</desc>
+<defs><filter id="blur" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="3.6"/></filter></defs>
+<rect x="0" y="0" width="800" height="452" rx="20" fill="#0f1012" />
+<text x="31.2" y="44" fill="#f1efe8" font-weight="700" textLength="556.8" lengthAdjust="spacingAndGlyphs">Something to help with the food we throw away at the café.</text>
+<text x="31.2" y="92" fill="#9a9fa9"  textLength="86.4" lengthAdjust="spacingAndGlyphs">It is for</text>
+<text x="204" y="92" fill="#8fb8ff"  textLength="96" lengthAdjust="spacingAndGlyphs">Dana Reyes</text>
+<text x="300" y="92" fill="#f1efe8"  textLength="153.6" lengthAdjust="spacingAndGlyphs">, who closes the</text>
+<text x="463.2" y="92" fill="#8fb8ff"  textLength="38.4" lengthAdjust="spacingAndGlyphs">café</text>
+<text x="511.2" y="92" fill="#f1efe8"  textLength="19.2" lengthAdjust="spacingAndGlyphs">on</text>
+<text x="540" y="92" fill="#8fb8ff"  textLength="105.6" lengthAdjust="spacingAndGlyphs">Pine Street</text>
+<text x="645.6" y="92" fill="#f1efe8"  textLength="9.6" lengthAdjust="spacingAndGlyphs">.</text>
+<text x="31.2" y="116" fill="#9a9fa9"  textLength="144" lengthAdjust="spacingAndGlyphs">What goes wrong</text>
+<text x="204" y="116" fill="#5d626e"  textLength="576" lengthAdjust="spacingAndGlyphs">▒▒▒▒▒▒▒▒▒░t▒░▒▒▒▒░▒▒▒▒░▒▒e░▒▒▒▒░▒▒░▒▒▒▒▒░▒▒▒▒░▒▒░th▒░▒▒▒▒░░░</text>
+<text x="31.2" y="140" fill="#9a9fa9"  textLength="153.6" lengthAdjust="spacingAndGlyphs">What they do now</text>
+<text x="204" y="140" fill="#5d626e"  textLength="576" lengthAdjust="spacingAndGlyphs">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="31.2" y="164" fill="#f1efe8" font-weight="700" textLength="115.2" lengthAdjust="spacingAndGlyphs">It worked if</text>
+<text x="204" y="164" fill="#5d626e"  textLength="576" lengthAdjust="spacingAndGlyphs">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="31.2" y="188" fill="#9a9fa9"  textLength="115.2" lengthAdjust="spacingAndGlyphs">It is needed</text>
+<text x="204" y="188" fill="#5d626e"  textLength="576" lengthAdjust="spacingAndGlyphs">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="31.2" y="212" fill="#9a9fa9"  textLength="124.8" lengthAdjust="spacingAndGlyphs">It leaves out</text>
+<text x="204" y="212" fill="#5d626e"  textLength="576" lengthAdjust="spacingAndGlyphs">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="31.2" y="236" fill="#9a9fa9"  textLength="48" lengthAdjust="spacingAndGlyphs">First</text>
+<text x="204" y="236" fill="#5d626e"  textLength="576" lengthAdjust="spacingAndGlyphs">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text x="204" y="284" fill="#f1efe8" font-weight="700" textLength="28.8" lengthAdjust="spacingAndGlyphs">22%</text>
+<text x="242.4" y="284" fill="#9a9fa9"  textLength="48" lengthAdjust="spacingAndGlyphs">clear</text>
+<text x="31.2" y="332" fill="#f1efe8"  textLength="48" lengthAdjust="spacingAndGlyphs">I see</text>
+<text x="88.8" y="332" fill="#8fb8ff"  textLength="57.6" lengthAdjust="spacingAndGlyphs">a name</text>
+<text x="156" y="332" fill="#f1efe8"  textLength="28.8" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="194.4" y="332" fill="#8fb8ff"  textLength="67.2" lengthAdjust="spacingAndGlyphs">a place</text>
+<text x="261.6" y="332" fill="#f1efe8"  textLength="9.6" lengthAdjust="spacingAndGlyphs">.</text>
+<text x="280.8" y="332" fill="#9a9fa9"  textLength="336" lengthAdjust="spacingAndGlyphs">I cannot tell whether they want it.</text>
+<text x="31.2" y="380" fill="#f1efe8" font-weight="700" textLength="268.8" lengthAdjust="spacingAndGlyphs">How will you know it worked?</text>
+<text x="31.2" y="404" fill="#8fb8ff"  textLength="9.6" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="60" y="404" fill="#f1efe8"  textLength="201.6" lengthAdjust="spacingAndGlyphs">People would love it.</text>
+<text x="31.2" y="428" fill="#8fb8ff"  textLength="9.6" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="60" y="428" fill="#f1efe8"  textLength="614.4" lengthAdjust="spacingAndGlyphs">The bin goes from 14 croissants a night to 3, counted on June 1.</text>
+</svg>

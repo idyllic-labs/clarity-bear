@@ -1,0 +1,24 @@
+{
+  "name": "clarity-bear",
+  "version": "0.1.0",
+  "description": "Interviews you about a rough idea and shows what is still unclear.",
+  "license": "MIT",
+  "repository": "github:idyllic-labs/clarity-bear",
+  "homepage": "https://idylliclabs.com/projects/clarity-bear",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "bin": { "clarity-bear": "src/cli.ts" },
+  "engines": { "bun": ">=1.3" },
+  "scripts": {
+    "play": "bun src/cli.ts",
+    "demo": "bun src/cli.ts --sample goldfish --auto",
+    "test": "bun test",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.0"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "keywords": ["interview", "specification", "brief", "requirements", "cli", "prompt"]
+}

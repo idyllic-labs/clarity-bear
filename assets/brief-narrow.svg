@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1368" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" role="img"><title>One brief at three moments</title><desc>Two vague answers: 9 percent clear. Three answers later: 40 percent clear. Finished, one blank: 90 percent clear. The subject left blank stays an empty line in the finished brief.</desc>
+<defs><filter id="blur" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="3.6"/></filter></defs>
+<rect x="0" y="0" width="480" height="1368" rx="20" fill="#0f1012" />
+<text x="20" y="42" fill="#f1efe8" font-weight="700" font-size="20">Two vague answers</text>
+<text x="460" y="42" fill="#b4b8c1" font-size="20" text-anchor="end">9% clear</text>
+<rect x="118" y="60" width="342" height="386" rx="12" fill="#f1efe8" />
+<text x="20" y="96" fill="#b4b8c1" >It is for</text>
+<g filter="url(#blur)">
+<rect x="128" y="82.25" width="76" height="17.5" rx="4" fill="#ffaab3" />
+<text x="130" y="96.25" fill="#17181c" textLength="225" lengthAdjust="spacingAndGlyphs">Everyone who hates waste.</text>
+</g>
+<rect x="113" y="66" width="352" height="50" rx="9" fill="#565a66" opacity="0.85"/>
+<text x="20" y="141" fill="#b4b8c1" >What goes</text>
+<text x="20" y="159" fill="#b4b8c1" >wrong</text>
+<g filter="url(#blur)">
+<rect x="128" y="126.5" width="85" height="17.5" rx="4" fill="#ffaab3" />
+<text x="130" y="140.5" fill="#17181c" textLength="306" lengthAdjust="spacingAndGlyphs">Something to help with the food we</text>
+<rect x="290" y="146" width="40" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="160" fill="#17181c" textLength="198" lengthAdjust="spacingAndGlyphs">throw away at the café</text>
+</g>
+<rect x="113" y="120" width="352" height="50" rx="9" fill="#565a66" opacity="0.85"/>
+<text x="20" y="195" fill="#b4b8c1" >What they</text>
+<text x="20" y="213" fill="#b4b8c1" >do now</text>
+<g filter="url(#blur)">
+</g>
+<rect x="113" y="174" width="352" height="50" rx="9" fill="#565a66" opacity="1"/>
+<text x="20" y="249" fill="#b4b8c1" >It worked</text>
+<text x="20" y="267" fill="#b4b8c1" >if</text>
+<g filter="url(#blur)">
+<rect x="128" y="244.25" width="58" height="17.5" rx="4" fill="#ffaab3" />
+<rect x="191" y="244.25" width="94" height="17.5" rx="4" fill="#ffaab3" />
+<text x="130" y="258.25" fill="#17181c" textLength="189" lengthAdjust="spacingAndGlyphs">People would love it.</text>
+</g>
+<rect x="113" y="228" width="352" height="50" rx="9" fill="#565a66" opacity="0.93"/>
+<text x="20" y="303" fill="#b4b8c1" >It is</text>
+<text x="20" y="321" fill="#b4b8c1" >needed</text>
+<g filter="url(#blur)">
+</g>
+<rect x="113" y="282" width="352" height="50" rx="9" fill="#565a66" opacity="1"/>
+<text x="20" y="357" fill="#b4b8c1" >It leaves</text>
+<text x="20" y="375" fill="#b4b8c1" >out</text>
+<g filter="url(#blur)">
+</g>
+<rect x="113" y="336" width="352" height="50" rx="9" fill="#565a66" opacity="1"/>
+<text x="20" y="420" fill="#b4b8c1" >First</text>
+<g filter="url(#blur)">
+</g>
+<rect x="113" y="390" width="352" height="50" rx="9" fill="#565a66" opacity="1"/>
+<text x="20" y="494" fill="#f1efe8" font-weight="700" font-size="20">Three answers later</text>
+<text x="460" y="494" fill="#b4b8c1" font-size="20" text-anchor="end">40% clear</text>
+<rect x="118" y="512" width="342" height="386" rx="12" fill="#f1efe8" />
+<text x="20" y="548" fill="#b4b8c1" >It is for</text>
+<rect x="128" y="524.5" width="94" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="371" y="524.5" width="40" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="538.5" fill="#17181c" textLength="306" lengthAdjust="spacingAndGlyphs">Dana Reyes, who closes the café on</text>
+<rect x="128" y="544" width="103" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="558" fill="#17181c" textLength="108" lengthAdjust="spacingAndGlyphs">Pine Street.</text>
+<text x="20" y="593" fill="#b4b8c1" >What goes</text>
+<text x="20" y="611" fill="#b4b8c1" >wrong</text>
+<rect x="128" y="578.5" width="112" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="245" y="578.5" width="40" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="380" y="578.5" width="22" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="592.5" fill="#17181c" textLength="270" lengthAdjust="spacingAndGlyphs">Last Tuesday Dana threw out 14</text>
+<text x="130" y="612" fill="#17181c" textLength="198" lengthAdjust="spacingAndGlyphs">croissants at closing.</text>
+<text x="20" y="647" fill="#b4b8c1" >What they</text>
+<text x="20" y="665" fill="#b4b8c1" >do now</text>
+<g filter="url(#blur)">
+<rect x="173" y="642.25" width="67" height="17.5" rx="4" fill="#ffaab3" />
+<text x="130" y="656.25" fill="#17181c" textLength="234" lengthAdjust="spacingAndGlyphs">They sort of deal with it.</text>
+</g>
+<rect x="113" y="626" width="352" height="50" rx="9" fill="#565a66" opacity="0.85"/>
+<text x="20" y="701" fill="#b4b8c1" >It worked</text>
+<text x="20" y="719" fill="#b4b8c1" >if</text>
+<g filter="url(#blur)">
+<rect x="128" y="696.25" width="58" height="17.5" rx="4" fill="#ffaab3" />
+<rect x="191" y="696.25" width="94" height="17.5" rx="4" fill="#ffaab3" />
+<text x="130" y="710.25" fill="#17181c" textLength="189" lengthAdjust="spacingAndGlyphs">People would love it.</text>
+</g>
+<rect x="113" y="680" width="352" height="50" rx="9" fill="#565a66" opacity="0.93"/>
+<text x="20" y="755" fill="#b4b8c1" >It is</text>
+<text x="20" y="773" fill="#b4b8c1" >needed</text>
+<g filter="url(#blur)">
+</g>
+<rect x="113" y="734" width="352" height="50" rx="9" fill="#565a66" opacity="1"/>
+<text x="20" y="809" fill="#b4b8c1" >It leaves</text>
+<text x="20" y="827" fill="#b4b8c1" >out</text>
+<g filter="url(#blur)">
+</g>
+<rect x="113" y="788" width="352" height="50" rx="9" fill="#565a66" opacity="1"/>
+<text x="20" y="872" fill="#b4b8c1" >First</text>
+<g filter="url(#blur)">
+</g>
+<rect x="113" y="842" width="352" height="50" rx="9" fill="#565a66" opacity="1"/>
+<text x="20" y="946" fill="#f1efe8" font-weight="700" font-size="20">Finished, one blank</text>
+<text x="460" y="946" fill="#b4b8c1" font-size="20" text-anchor="end">90% clear</text>
+<rect x="118" y="964" width="342" height="386" rx="12" fill="#f1efe8" />
+<text x="20" y="1000" fill="#b4b8c1" >It is for</text>
+<rect x="128" y="976.5" width="94" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="371" y="976.5" width="40" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="990.5" fill="#17181c" textLength="306" lengthAdjust="spacingAndGlyphs">Dana Reyes, who closes the café on</text>
+<rect x="128" y="996" width="103" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="1010" fill="#17181c" textLength="108" lengthAdjust="spacingAndGlyphs">Pine Street.</text>
+<text x="20" y="1045" fill="#b4b8c1" >What goes</text>
+<text x="20" y="1063" fill="#b4b8c1" >wrong</text>
+<rect x="128" y="1030.5" width="112" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="245" y="1030.5" width="40" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="380" y="1030.5" width="22" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="1044.5" fill="#17181c" textLength="270" lengthAdjust="spacingAndGlyphs">Last Tuesday Dana threw out 14</text>
+<text x="130" y="1064" fill="#17181c" textLength="198" lengthAdjust="spacingAndGlyphs">croissants at closing.</text>
+<text x="20" y="1099" fill="#b4b8c1" >What they</text>
+<text x="20" y="1117" fill="#b4b8c1" >do now</text>
+<rect x="128" y="1084.5" width="103" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="236" y="1084.5" width="40" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="344" y="1084.5" width="94" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="1098.5" fill="#17181c" textLength="306" lengthAdjust="spacingAndGlyphs">Every night Dana spends 20 minutes</text>
+<text x="130" y="1118" fill="#17181c" textLength="180" lengthAdjust="spacingAndGlyphs">calling the shelter.</text>
+<text x="20" y="1153" fill="#b4b8c1" >It worked</text>
+<text x="20" y="1171" fill="#b4b8c1" >if</text>
+<rect x="290" y="1138.5" width="22" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="416" y="1138.5" width="13" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="1152.5" fill="#17181c" textLength="297" lengthAdjust="spacingAndGlyphs">The bin goes from 14 croissants a</text>
+<rect x="128" y="1158" width="49" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="209" y="1158" width="13" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="308" y="1158" width="85" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="1172" fill="#17181c" textLength="270" lengthAdjust="spacingAndGlyphs">night to 3, counted on June 1.</text>
+<text x="20" y="1207" fill="#b4b8c1" >It is</text>
+<text x="20" y="1225" fill="#b4b8c1" >needed</text>
+<rect x="128" y="1202.25" width="112" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="1216.25" fill="#17181c" textLength="117" lengthAdjust="spacingAndGlyphs">In two weeks.</text>
+<text x="20" y="1261" fill="#b4b8c1" >It leaves</text>
+<text x="20" y="1279" fill="#b4b8c1" >out</text>
+<path d="M130 1273 H446" stroke="#8d8a80" stroke-width="2"/>
+<text x="20" y="1324" fill="#b4b8c1" >First</text>
+<rect x="128" y="1300.5" width="76" height="17.5" rx="4" fill="#8fb8ff" />
+<rect x="209" y="1300.5" width="40" height="17.5" rx="4" fill="#8fb8ff" />
+<text x="130" y="1314.5" fill="#17181c" textLength="297" lengthAdjust="spacingAndGlyphs">Tomorrow Dana writes the count on</text>
+<text x="130" y="1334" fill="#17181c" textLength="135" lengthAdjust="spacingAndGlyphs">the whiteboard.</text>
+</svg>

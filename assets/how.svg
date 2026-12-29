@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 862" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" role="img"><title>How the next question is chosen</title><desc>The answer "Dana Reyes closes the café." is marked. The subject finds what it waits for. Every subject has a gap, and the largest, What goes wrong, leads to the question "What goes wrong today? Describe the last time it happened."</desc>
+<defs><filter id="blur" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="3.6"/></filter></defs>
+<rect x="0" y="0" width="880" height="862" rx="20" fill="#0f1012" />
+<rect x="20" y="20" width="840" height="112" rx="16" fill="#17181c" />
+<text x="44" y="60" fill="#b4b8c1" >You answer “Who is it for?”</text>
+<rect x="41" y="81" width="126" height="30" rx="6" fill="#8fb8ff" />
+<rect x="305" y="81" width="54" height="30" rx="6" fill="#8fb8ff" />
+<text x="44" y="103" fill="#f1efe8" xml:space="preserve"></text>
+<text x="44" y="103" fill="#17181c" >Dana Reyes</text>
+<text x="164" y="103" fill="#f1efe8" xml:space="preserve"> closes the </text>
+<text x="308" y="103" fill="#17181c" >café</text>
+<text x="356" y="103" fill="#f1efe8" xml:space="preserve">.</text>
+<text x="368" y="103" fill="#17181c" ></text>
+<text x="404" y="103" fill="#8fb8ff" >a name, a place</text>
+<path d="M440 142 v22" stroke="#2b2c33" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="174" width="840" height="160" rx="16" fill="#17181c" />
+<text x="44" y="214" fill="#b4b8c1" >The subject compares that with what it waits for</text>
+<rect x="44" y="237" width="20" height="20" rx="6" fill="#8fb8ff" />
+<text x="80" y="254" fill="#f1efe8" >a name</text>
+<text x="836" y="254" fill="#b4b8c1" text-anchor="end">worth 5</text>
+<rect x="44" y="275" width="20" height="20" rx="6" fill="#8fb8ff" />
+<text x="80" y="292" fill="#f1efe8" >a place</text>
+<text x="836" y="292" fill="#b4b8c1" text-anchor="end">worth 2</text>
+<path d="M440 344 v22" stroke="#2b2c33" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="376" width="840" height="312" rx="16" fill="#17181c" />
+<text x="44" y="416" fill="#b4b8c1" >Every subject has a gap, and the largest one is next</text>
+<text x="44" y="458" fill="#f1efe8" font-weight="700">What goes wrong</text>
+<rect x="270" y="444" width="440" height="14" rx="7" fill="#2b2c33" />
+<rect x="270" y="444" width="334.4" height="14" rx="7" fill="#8fb8ff" />
+<text x="836" y="458" fill="#f1efe8" text-anchor="end">0.76</text>
+<text x="44" y="492" fill="#b4b8c1" >What they do now</text>
+<rect x="270" y="478" width="440" height="14" rx="7" fill="#2b2c33" />
+<rect x="270" y="478" width="330" height="14" rx="7" fill="#6d727d" />
+<text x="836" y="492" fill="#b4b8c1" text-anchor="end">0.75</text>
+<text x="44" y="526" fill="#b4b8c1" >First</text>
+<rect x="270" y="512" width="440" height="14" rx="7" fill="#2b2c33" />
+<rect x="270" y="512" width="308" height="14" rx="7" fill="#6d727d" />
+<text x="836" y="526" fill="#b4b8c1" text-anchor="end">0.70</text>
+<text x="44" y="560" fill="#b4b8c1" >It is needed</text>
+<rect x="270" y="546" width="440" height="14" rx="7" fill="#2b2c33" />
+<rect x="270" y="546" width="264" height="14" rx="7" fill="#6d727d" />
+<text x="836" y="560" fill="#b4b8c1" text-anchor="end">0.60</text>
+<text x="44" y="594" fill="#b4b8c1" >It leaves out</text>
+<rect x="270" y="580" width="440" height="14" rx="7" fill="#2b2c33" />
+<rect x="270" y="580" width="242" height="14" rx="7" fill="#6d727d" />
+<text x="836" y="594" fill="#b4b8c1" text-anchor="end">0.55</text>
+<text x="44" y="628" fill="#b4b8c1" >It worked if</text>
+<rect x="270" y="614" width="440" height="14" rx="7" fill="#2b2c33" />
+<rect x="270" y="614" width="178.2" height="14" rx="7" fill="#6d727d" />
+<text x="836" y="628" fill="#b4b8c1" text-anchor="end">0.41</text>
+<text x="44" y="662" fill="#b4b8c1" >It is for</text>
+<rect x="270" y="648" width="440" height="14" rx="7" fill="#2b2c33" />
+<rect x="270" y="648" width="0" height="14" rx="7" fill="#6d727d" />
+<text x="836" y="662" fill="#b4b8c1" text-anchor="end">0.00</text>
+<path d="M440 698 v22" stroke="#2b2c33" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="730" width="840" height="112" rx="16" fill="#17181c" />
+<text x="44" y="770" fill="#b4b8c1" >It asks</text>
+<text x="44" y="812" fill="#f1efe8" font-weight="700">What goes wrong today? Describe the last time it happened.</text>
+</svg>

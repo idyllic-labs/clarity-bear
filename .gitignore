@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.*
+.DS_Store
+*.log
+/brief*.md
+/brief*.json
+/bug*.md
+/bug*.json
